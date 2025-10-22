@@ -1,0 +1,5 @@
+{
+  "name": "LumaTrade Crypto Dashboard",
+  "description": "A visually appealing and functional cryptocurrency trading dashboard UI, inspired by a modern design. It features a real-time price chart, a trading panel, and a list of exchanges, all presented in a sleek dark mode.",
+  "requestFramePermissions": []
+}
